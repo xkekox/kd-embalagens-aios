@@ -1,0 +1,61 @@
+
+# PROJETO 5K: SCRIPTS DE RECUPERAÇÃO DE VENDAS (MÉTODO FINCH)
+
+Este arquivo contém as sequências de mensagens para recuperação de vendas em diferentes cenários (Cartão Recusado, Boleto Gerado e Carrinho Abandonado).
+
+## 1. CENÁRIO: CARTÃO RECUSADO [💳❌]
+
+### Sequência WhatsApp
+- **DIA 1:** "Opa {{nome}}, aqui é o Gustavo da equipe da Ana do Ketox 30! Vi que você teve alguns problemas pra garantir a sua vaga no programa e queria te ajudar 😁. Você chegou a conferir se os dados do cartão estavam certinhos?"
+- **DIA 2:** "Oii {{nome}}, ainda tem uma vaga reservada pra você nessa turma nova do Ketox 30. A Gisele, uma de nossas alunas da última turma, emagreceu 6 kg em 11 dias. Olha só o depoimento dela 👇. [IMAGEM PROVA SOCIAL 1]. Imagina você com os mesmos resultados? Corre lá e pega a sua vaga que ta reservada. Aqui vai o link: https://bit.ly/ketoxsf"
+- **DIA 3:** "Oii {{nome}}, estou te mandando essa última mensagem porque hoje a gente ta fechando essa turma do Ketox 30 e não sei quando vamos abrir de novo. Você vai perder a chance de emagrecer de vez e fazer parte do grupo de mais de 5.000 mulheres que já tiveram suas vidas transformadas?"
+
+### Sequência SMS
+- **DIA 1:** "Ops, vc tentou garantir uma vaga no Ketox30, mas algo deu errado, confere os dados do cartão e tenta + uma vez aqui: https://bit.ly/ketoxsf"
+- **DIA 2:** "Oi {{nome}}, tudo certo? Conseguiu garantir sua vaga pra emagrecer de vez? Não? Corre que as vagas estão acabando: https://bit.ly/ketoxsf"
+
+### Sequência Mista (Ligação + SMS)
+- **DIA 1:** [LIGAÇÃO: Áudio 1] + [SMS: "Ola {{nome}}, Ana aqui, liguei pra avisar que deu algo errado pra garantir sua vaga no ketox30. Tenta de novo aqui: https://bit.ly/ketoxsf"]
+- **DIA 2:** [LIGAÇÃO: Áudio 2] + [SMS: "[KETOX30] Oi, liguei de novo, quem sabe você não é a próxima a emagrecer 7kg em 14 dias? Garanta sua vaga no ketox30: https://bit.ly/ketoxsf"]
+- **DIA 3:** [LIGAÇÃO: Áudio 3] + [SMS: "Oii {{nome}}, te liguei agora pouco, aqui vai o link pra você fazer parte do programa Ketox30 e emagrecer de vez: https://bit.ly/ketoxsf"]
+
+---
+
+## 2. CENÁRIO: BOLETO GERADO [🧾]
+
+### Sequência WhatsApp
+- **DIA 1:** "Opa {{nome}}, tudo bem? 😁"
+- **DIA 2:** "Opa {{nome}}, deu tudo certinho com o pagamento do seu boleto do ketox 30? Olha o depoimento que eu recebi esses dias da Rita, uma aluna da nossa última turma: [IMAGEM PROVA SOCIAL 4]"
+- **DIA 3:** "Oii {{nome}}, tudo joia por ai? To passando rapidinho porque aqui no sistema ainda não apareceu o pagamento do boleto do Ketox 30 pra garantir sua vaga. Deu tudo certo? Olha o que a Simone falou sobre o Ketox 30: [IMAGEM PROVA SOCIAL 5]"
+
+### Sequência SMS
+- **DIA 1:** "KETOX 30: Uhu, você gerou um boleto! Imagine ter os mesmos resultados da Ana que emagreceu 7 kg em 14 dias? Pague o boleto e saiba como..."
+- **DIA 2:** "KETOX 30: {{nome}}, tudo certo? Já pagou seu boleto do Ketox 30? Ele vence hoje, garanta sua vaga e comece a DERRETER gordura hoje mesmo!"
+
+---
+
+## 3. CENÁRIO: CARRINHO ABANDONADO [🛒💨]
+
+### Sequência WhatsApp
+- **DIA 1:** "Opa {{nome}}, aqui é o Gustavo da equipe da Ana do Ketox 30! Vi que você quaase garantiu sua vaga no programa e queria te ajudar 😁. Tem alguma dúvida que eu possa te ajudar?"
+- **DIA 2:** "Oii {{nome}}, ainda tem uma vaga reservada pra você nessa turma nova do Ketox 30. Olha o que a Roberta, uma de nossas alunas me falou 👇 [IMAGEM PROVA SOCIAL 3]. Dá pra você ter os mesmos resultados em pouquíssimo tempo ou até mesmo resultados ainda melhores. O que você acha?"
+- **DIA 3:** "Oii {{nome}}, estou te mandando essa última mensagem porque hoje a gente ta fechando essa turma do Ketox 30 e não sei quando vamos abrir de novo. Você vai perder a chance de emagrecer de vez e fazer parte do grupo de mais de 5.000 mulheres que já tiveram suas vidas transformadas?"
+
+### Sequência SMS (Carrinho Abandonado)
+- **DIA 1:** "Vi aqui que vc quase garantiu uma vaga pra participar do programa ketox 30 e emagrecer de vez. Ainda da tempo, link: https://bit.ly/ketoxsf"
+- **DIA 2:** "Oi {{nome}}, imagine emagrecer 7 kg em 14 dias? Você pode também, garanta a sua vaga no Ketox30 e saiba como: https://bit.ly/ketoxsf"
+
+---
+
+## 4. CENÁRIO: COMPRA REALIZADA [✅]
+
+### Sequência WhatsApp
+- **DIA 1:** "Boooa {{nome}}, to passando só pra avisar que ta tudo certo e a sua compra do Ketox 30 foi realizada com sucesso! Em breve você vai receber um email com os seus dados de acesso. Parabéns, tenho certeza que você vai gostar demais do programa!! 🤩"
+
+---
+
+## 5. REGRAS E OBSERVAÇÕES IMPORTANTES
+- **Remoção Automática:** Cada status novo (ex: comprou) deve remover automaticamente a pessoa da sequência anterior (ex: boleto ou carrinho).
+- **Aquecimento de Chip:** Usar um número de WhatsApp "aquecido" (mais de 7 dias de uso e com troca de mensagens real) para evitar banimentos.
+- **Expansão:** As sequências podem ser aumentadas com mais dias de interação se necessário.
+- **Etiquetas:** O uso de etiquetas manuais no WhatsApp web/desktop pode ser usado para automatizar a remoção de pessoas de sequências específicas.

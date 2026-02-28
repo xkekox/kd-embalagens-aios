@@ -1,0 +1,45 @@
+# --- ESTRUTURA E SEGREDOS: CURSO NÔMADE MILIONÁRIO (TIAGO FINCH) ---
+
+### MÓDULO: INFRAESTRUTURA E CONFIGURAÇÃO
+1. Business Manager (BM) do Facebook:
+   - Painel essencial para gestão profissional.
+   - Limites iniciais: 2 BMs por perfil, 1 conta de anúncio cada.
+   - Escalonamento: Após o primeiro gasto, o limite sobe para 5 contas de anúncios.
+   - Pagamentos: Uso de cartões com cobrança automática para evitar pausas em campanhas vencedoras.
+
+2. FanPages e Presença:
+   - Devem transmitir autoridade e profissionalismo.
+   - Não é necessário usar imagem real do dono em nichos "black" ou genéricos.
+
+3. Domínios e Hospedagem:
+   - Provedor recomendado: HostGator (pelo custo-benefício e suporte WP).
+   - Extensões estratégicas: .life (baratas e com boa aceitação em anúncios).
+   - Segurança: Instalação obrigatória de SSL (HTTPS).
+
+4. WordPress e Ferramentas Técnicas:
+   - Plugin Hotlink Plus: Essencial para gestão de links e redirecionamentos.
+   - Camuflagem (Cloaking): Usada para esconder a página de vendas real dos robôs revisores do Facebook, permitindo rodar ofertas mais agressivas.
+   - Facebook Debugger: Usado para "limpar" a memória do Facebook sobre uma URL quando o site é alterado.
+
+### MÓDULO: O CÉREBRO DO RASTREIO (PIXEL)
+1. Instalação e Rastreamento:
+   - O Pixel deve estar em todas as páginas (Página de Vendas, Checkout, Obrigado).
+   - Eventos principais: ViewContent, InitiateCheckout, Purchase, Lead.
+
+2. Otimização e Conversões Personalizadas:
+   - Diferenciar tráfego de Cartão vs. Boleto.
+   - Treinamento da IA: O Pixel "aprende" quem é o comprador ideal conforme as vendas acontecem.
+
+3. Inteligência Compartilhada:
+   - Compartilhar o Pixel entre BMs para proteger a inteligência dos dados em caso de bloqueio de uma conta específica.
+
+### ESTRATÉGIAS DE VENDA AMERICANA
+1. O Funil de 3 Etapas:
+   - Anúncio (Curiosidade/Impacto) -> VSL (Vídeo de Vendas Hipnótico) -> Checkout.
+2. Públicos (Lookalike):
+   - Criação de públicos semelhantes aos que já compraram para escalar o faturamento.
+3. Aquecimento de Contas (Warm-up):
+   - Iniciar com baixo orçamento em campanhas de "Engajamento" para ganhar confiança do Facebook antes de subir a campanha de "Conversão" agressiva.
+
+---
+*Dados extraídos diretamente do mapa mental oficial do curso Nômade Milionário.*

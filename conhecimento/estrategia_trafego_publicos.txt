@@ -1,0 +1,34 @@
+
+# ESTRATÉGIA DE TRÁFEGO PAGO: COMO DESCOBRIR OS MELHORES PÚBLICOS (MÉTODO FINCH - ATUALIZADO)
+
+## 1. CRITÉRIOS DE VALIDAÇÃO DE CRIATIVOS
+Para avançar para a fase de teste de públicos, um criativo deve atingir pelo menos **2 dos 3 critérios** abaixo:
+1. **CPA (Custo por Venda):** Dentro da meta estabelecida. [✅]
+2. **Initiate Checkout:** Volume e custo de iniciates saudáveis. [✅]
+3. **Métricas Secundárias:** CTR de Link acima de 2%. [✅]
+
+*Se nenhum criativo passar, repita o processo com criativos novos antes de escalar.*
+
+## 2. ESTRUTURA DA COMPANHA (CBO vs ABO)
+- **CBO (Orçamento na Campanha):** Recomendado para encontrar o melhor público de forma automática. 
+    - 1 Campanha -> 5 Conjuntos -> Anúncios Vencedores em cada.
+- **ABO (Orçamento no Conjunto):** Usado para controle individual de gastos por público.
+    - 1 Campanha -> 4 ou 5 Conjuntos (Orçamento individual por 💰) -> Anúncios Vencedores.
+
+## 3. SUGESTÕES DE ORÇAMENTO (CAMPANHA CBO)
+Opções de orçamento diário para a campanha de teste:
+1. Valor de uma comissão do produto (para afiliados).
+2. Valor da METADE do ticket do produto.
+3. Valor do seu CPA IDEAL.
+4. Valor completo do TICKET do produto (Escala rápida).
+
+## 4. SEGMENTAÇÃO DOS 5 CONJUNTOS (TESTE DE PÚBLICO)
+1. **Público Aberto:** Sem nenhum filtro.
+2. **Aberto + 1 Interesse:** Mínimo de 1 milhão de pessoas no interesse.
+3. **Regional:** Máximo 3 regiões específicas (Ex: SP, RJ, MG).
+4. **Mobile Only:** Apenas Posicionamentos Mobile (Feed FB/IG).
+5. **Aberto + Idade Estrita:** Intervalo máximo de 5 ANOS (Ex: 25 a 30 anos).
+
+## 5. REGRAS DE OURO
+- Coloque apenas os ANÚNCIOS VENCEDORES (validados na fase 1) dentro de cada conjunto.
+- Se o teste falhar, volte um passo e crie novos anúncios. Não tente escalar o que não foi validado.

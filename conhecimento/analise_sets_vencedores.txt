@@ -1,0 +1,24 @@
+
+# O TESTE INFALÍVEL PARA ESTRATÉGIA DE LONGO PRAZO (MÉTODO FINCH)
+
+Este conhecimento detalha como analisar conjuntos de anúncios, quando pausar e como identificar segmentações vencedoras.
+
+## 1. ANÁLISE DA MELHOR SEGMENTAÇÃO
+Um conjunto é considerado vencedor se atender a estas 2 métricas:
+1. **Gasto vs CTR:** O conjunto com maior valor em gastos possui um criativo com CTR de Link maior que 2%?
+2. **Vendas:** Independente do valor gasto, o conjunto já contabilizou alguma venda?
+
+## 2. ENTENDA O SEU LIMITE (A MÉTRICA MESTRA: CPA)
+O CPA (Custo por Aquisição) é quanto você está disposto a pagar por cada venda.
+- **Regra de Vencedores:** Até o teste de criativo, qualquer venda com lucro é considerada vencedora. Na escala, você precisa de um CPA claro.
+- **Sugestão de CPA Ideal:** O CPA deve ser igual a **50% do valor da sua comissão/lucro**.
+- *Nota:* Isso pode variar de acordo com o percentual de retorno que você aceita receber.
+
+## 3. TOMADA DE DECISÃO: QUAIS CONJUNTOS PAUSAR?
+- **Pausa em 24 Horas:** Pausar conjuntos que NÃO realizaram venda E que ao mesmo tempo tenham CTR de Link menor que 2%.
+- **Descarte Completo:** Só descartar um conjunto após ele gastar o valor de **1 Ticket Mínimo** do produto sem realizar NENHUMA venda (seja cartão ou boleto).
+- **Lógica de Orçamento Baixo:** O objetivo aqui é cortar atalhos e descobrir segmentações vencedoras gastando o mínimo possível.
+
+## 4. O QUE FAZER COM O CONJUNTO VENCEDOR
+- O conjunto vencedor deve conter o melhor criativo (ou os 2 melhores) validados anteriormente.
+- **Seleção Final:** Dentro do conjunto, um anúncio sempre se destacará (maior CTR ou mais vendas). Este é o anúncio que deve ser mantido para os próximos passos de escala.

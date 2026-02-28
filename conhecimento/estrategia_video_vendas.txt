@@ -1,0 +1,38 @@
+
+# CONHECIMENTO EXTRAÍDO: ESTRATÉGIA DE VÍDEO DE VENDAS (THIAGO FINCH / NÔMADE MILIONÁRIO)
+
+## 1. O JEITO CERTO DE INSERIR VÍDEO NA PÁGINA
+- **Chamada para Ação Clara:** Deve haver uma instrução óbvia para o usuário. 
+- **Objetivo Primário:** Após ler a headline matadora, a PRIMEIRA coisa que o visitante deve fazer é dar o play no vídeo. O site deve "gritar" que o vídeo existe.
+
+## 2. OS 3 ERROS FATAIS NO VÍDEO (PÁGINA DE VENDAS)
+
+### Erro 1: Posição do Vídeo em Dispositivos Móveis (Mobile)
+- **O JEITO ERRADO:** Fazer o visitante ter que rolar a tela para baixo para descobrir que existe um vídeo.
+- **O JEITO CORRETO:** Vídeo visível logo na primeira row (Primeiro Quadrante). A headline deve ser curta e responsiva para que o vídeo apareça no topo sem necessidade de scroll.
+- **Dica de 1 Milhão:** A maior parte das vendas vem do Mobile. Se o vídeo não está visível de cara, você está perdendo dinheiro.
+
+### Erro 2: Barra de Reprodução Aparente em Mobile
+- **Problema:** Mostrar o tempo total do vídeo ou permitir que o usuário pule partes pode desmotivá-lo ou fazê-lo queimar etapas.
+- **O JEITO ERRADO:** Usar players que exibem a linha do tempo obrigatoriamente (como YouTube padrão em certos navegadores).
+- **O JEITO CORRETO:** Usar players que escondam os controles (como o Vimeo ou códigos de programação especiais que contornam isso). O visitante deve assistir ao conteúdo sem saber quanto tempo falta.
+
+### Erro 3: Vídeo sem Call to Action (CTA) para o Play
+- **Necessidade:** É preciso facilitar o entendimento de que o usuário DEVE clicar para assistir. 100% das pessoas que caem na página devem ser induzidas a tomar a ação de dar o play.
+
+## 3. FERRAMENTAS E IMPLEMENTAÇÃO (FAÇA VOCÊ MESMO)
+
+### Criação de Thumbnails
+- **Ferramenta:** Canva.
+- **Elementos Essenciais:** Símbolo de "Play" no meio da imagem e texto claro dizendo "Aperte o Play". O design de fundo deve remeter ao produto.
+
+### Hospedagem de Vídeos
+- **Opção Paga (Vimeo):** Melhor para ocultar botões e barra de reprodução nativamente.
+- **Opção Gratuita (YouTube):** Requer uso de códigos de programação específicos para ocultar controles e garantir que a barra não apareça no Mobile.
+
+## 4. MODO FREELANCER (DELEGAÇÃO)
+- **Workana:** Usar preferencialmente o mesmo freelancer que criou a página de vendas.
+- **Briefing para o Job:** 
+    - Inserir o vídeo no espaço reservado (Primeiro Quadrante).
+    - Criar Thumbnail com sinal de "Aperte o Play" e símbolo central.
+    - O objetivo da Thumb é chamar a atenção imediata para o vídeo para que o play ocorra com um único clique.

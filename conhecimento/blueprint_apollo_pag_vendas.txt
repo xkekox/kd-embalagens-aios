@@ -1,0 +1,69 @@
+
+# BLUEPRINT APOLLO: A PÁGINA DE VENDAS MILIONÁRIA (MÉTODO FINCH)
+
+Este guia detalha a estrutura de uma página de vendas de alta conversão e como delegar sua criação.
+
+## 1. ORDEM DE EXECUÇÃO (DIY)
+1. Instalar WordPress no domínio.
+2. Instalar o Elementor (construtor de páginas).
+3. Subir o Template da página de vendas.
+4. Editar o conteúdo de acordo com o script.
+
+## 2. ESTRUTURA SEMÂNTICA (OS 9 PASSOS DO BLUEPRINT)
+
+### PASSO 1: HEADLINE (O TÍTULO MATADOR)
+*   **O Erro Comum:** Falar sobre o produto.
+*   **O Jeito Certo:** Falar sobre o que o cliente DESEJA. A headline dita o tom de toda a página.
+*   **Funções de uma grande Headline:** 
+    1. Conectar-se com o cliente.
+    2. Focar nos benefícios, não no produto.
+*   **Fórmula "De modo que":** Use para transformar recursos em benefícios atraentes.
+*   **Dica Ninja:** Use o site `swiped.co` para ideias de headlines multimilionárias.
+
+### PASSO 2: LEAD (PREPARAÇÃO DO CENÁRIO)
+Use uma das 3 abordagens para prender a atenção:
+1.  **Cenário Desconhecido:** Apresente um fato novo ou "segredo" que explique por que os métodos tradicionais falham (ex: efeito sanfona vs. mercado capitalista).
+2.  **Comece uma História:** Use uma narrativa pessoal de transformação (ex: do "aluno nota 6" ao "primeiro milhão aos 21 anos").
+3.  **Faça Perguntas de Conexão:** Liste as 5 principais objeções em forma de pergunta para o cliente sentir que você "lê a mente dele".
+
+### PASSO 3: HISTÓRIA (O PODER DA NARRATIVA)
+Uma grande história destrói objeções, vende mais e torna a concorrência irrelevante.
+*   **As 4 Etapas da História:**
+    1.  **Herói:** Quem é você (ou o personagem).
+    2.  **Obstáculo:** O problema intransponível que enfrentou.
+    3.  **Ponto de Virada:** O momento da descoberta/método.
+    4.  **A Vitória:** O resultado extraordinário (ex: o primeiro milhão, o carro dos sonhos).
+
+### PASSO 4: A OFERTA (DIFERENCIAÇÃO E VALOR)
+*   **Como se diferenciar:** Mesmo que existam produtos idênticos, o que torna a sua OFERTA única?
+*   **Empilhamento de Valor:** Insira bônus e "pilhas de ofertas" para aumentar o valor percebido.
+
+### PASSO 5: O ACORDO (ANCORAGEM E PREÇO)
+*   **Ancoragem:** As pessoas compram benefícios. Construa o valor antes de dar o preço.
+    1. Atribua um preço a cada benefício e bônus.
+    2. Mostre o valor total acumulado.
+    3. Apresente o "preço real" com uma queda brusca (Desconto sugerido de até 80%). *Nota: Descontos maiores que 80% podem desmerecer o produto.*
+
+### PASSO 6: URGÊNCIA E ESCASSEZ (4 FORMAS)
+1. **Quantidade:** "Apenas X unidades restantes".
+2. **Tempo:** "Você tem apenas X horas antes de perder a chance".
+3. **Tempo + Preço:** "Apenas X horas para comprar por este preço".
+4. **Tempo + Bônus:** "Apenas X horas para garantir estes bônus".
+
+### PASSO 7: GARANTIA (MÉTODOS DE SEGURANÇA)
+Utilize uma das 6 formas para remover o risco do cliente:
+1. Dinheiro de volta.
+2. Ficar com o produto.
+3. Pagar apenas a primeira parcela.
+4. 200% do dinheiro de volta (Garantia Condicional).
+5. Garantia de Resultados.
+6. A compra de um competidor.
+
+### PASSO 8: Q&A (QUEBRA DE OBJEÇÕES FINAIS)
+Insira as 6 perguntas mais frequentes no final da página (Ex: acesso ao produto, tempo de resultados, arpendimento, etc.). Reajuste conforme o feedback do seu suporte.
+
+## 3. MODO FREELANCER (DELEGAÇÃO NO WORKANA)
+*   **Briefing para Página:** 
+    *   Siga o modelo de elementos na ordem: Headline -> Vídeo -> Botão -> Texto.
+    *   A identidade visual pode ser nova, mas a ordem dos elementos é SAGRADA.
+    *   Peça em HTML para carregamento mais rápido.
